@@ -1,0 +1,125 @@
+{
+  "versao": "1.0",
+  "atualizado_em": "2026-07-27",
+  "bases": [
+    {
+      "codigo": "SINAPI",
+      "nome": "Sistema Nacional de Pesquisa de Custos e Índices da Construção Civil",
+      "orgao": "Caixa Econômica Federal / IBGE",
+      "tipo": "composicao_sintetica",
+      "ambito": "nacional",
+      "estados_disponiveis": [],
+      "arquivo_template": "dados/sinapi/{uf}/composicoes-sinapi-{uf}-latest.json",
+      "fonte_oficial": "https://www.caixa.gov.br/site/paginas/downloads.aspx",
+      "ativo": true
+    },
+    {
+      "codigo": "SICRO3",
+      "nome": "Sistema de Custos Referenciais de Obras",
+      "orgao": "DNIT — Departamento Nacional de Infraestrutura de Transportes",
+      "tipo": "composicao_sintetica",
+      "ambito": "nacional",
+      "estados_disponiveis": [],
+      "arquivo_template": "dados/sicro3/{uf}/composicoes-sicro3-{uf}-latest.json",
+      "fonte_oficial": "https://www.gov.br/dnit/pt-br/assuntos/planejamento-e-pesquisa/custos-e-pagamentos/custos-de-obras/sicro",
+      "ativo": false,
+      "observacao": "Dados ainda não disponíveis neste repositório"
+    },
+    {
+      "codigo": "ORSE",
+      "nome": "Orçamento de Obras de Sergipe",
+      "orgao": "CEHOP/SE",
+      "tipo": "composicao_sintetica",
+      "ambito": "estadual",
+      "estados_disponiveis": [],
+      "arquivo_template": "dados/orse/se/composicoes-orse-se-latest.json",
+      "fonte_oficial": "https://www.cehop.se.gov.br/orse/",
+      "ativo": false,
+      "observacao": "Dados ainda não disponíveis neste repositório"
+    },
+    {
+      "codigo": "SEINFRA",
+      "nome": "Sistema de Custos da Infraestrutura do Ceará",
+      "orgao": "SEINFRA — Secretaria das Cidades e Infraestrutura / CE",
+      "tipo": "composicao_sintetica",
+      "ambito": "estadual",
+      "estados_disponiveis": [],
+      "arquivo_template": "dados/seinfra/ce/composicoes-seinfra-ce-latest.json",
+      "fonte_oficial": "https://seinfra.ce.gov.br/index.php/legislacao/tabela-de-precos",
+      "ativo": false,
+      "observacao": "Dados ainda não disponíveis neste repositório"
+    },
+    {
+      "codigo": "SUDECAP",
+      "nome": "Tabela de Preços SUDECAP",
+      "orgao": "SUDECAP — Superintendência de Desenvolvimento da Capital / BH",
+      "tipo": "composicao_sintetica",
+      "ambito": "municipal",
+      "estados_disponiveis": ["mg"],
+      "arquivo_template": "dados/sudecap/mg/composicoes-sudecap-mg-latest.json",
+      "fonte_oficial": "https://prefeitura.pbh.gov.br/sudecap/informacoes/sistemas-de-informacoes-e-custos-de-obras",
+      "ativo": false,
+      "observacao": "Dados ainda não disponíveis neste repositório"
+    },
+    {
+      "codigo": "EMOP",
+      "nome": "Tabela EMOP",
+      "orgao": "EMOP — Empresa de Obras Públicas do Estado do Rio de Janeiro",
+      "tipo": "composicao_sintetica",
+      "ambito": "estadual",
+      "estados_disponiveis": ["rj"],
+      "arquivo_template": "dados/emop/rj/composicoes-emop-rj-latest.json",
+      "fonte_oficial": "https://www.emop.rj.gov.br/",
+      "ativo": false,
+      "observacao": "Dados ainda não disponíveis neste repositório"
+    },
+    {
+      "codigo": "CPOS",
+      "nome": "Caderno de Preços de Obras e Serviços",
+      "orgao": "Prefeitura de São Paulo / SMUL",
+      "tipo": "composicao_sintetica",
+      "ambito": "municipal",
+      "estados_disponiveis": ["sp"],
+      "arquivo_template": "dados/cpos/sp/composicoes-cpos-sp-latest.json",
+      "fonte_oficial": "https://www.prefeitura.sp.gov.br/cidade/secretarias/licenciamento/obras_particulares/",
+      "ativo": false,
+      "observacao": "Dados ainda não disponíveis neste repositório"
+    },
+    {
+      "codigo": "SETOP",
+      "nome": "Tabela de Preços SETOP",
+      "orgao": "SETOP — Secretaria de Estado de Transportes e Obras Públicas / MG",
+      "tipo": "composicao_sintetica",
+      "ambito": "estadual",
+      "estados_disponiveis": ["mg"],
+      "arquivo_template": "dados/setop/mg/composicoes-setop-mg-latest.json",
+      "fonte_oficial": "https://www.infraestrutura.mg.gov.br/component/gmg/story/621",
+      "ativo": false,
+      "observacao": "Dados ainda não disponíveis neste repositório"
+    },
+    {
+      "codigo": "SCO",
+      "nome": "Sistema de Custos de Obras de Santa Catarina",
+      "orgao": "SIE — Secretaria de Infraestrutura e Mobilidade / SC",
+      "tipo": "composicao_sintetica",
+      "ambito": "estadual",
+      "estados_disponiveis": ["sc"],
+      "arquivo_template": "dados/sco/sc/composicoes-sco-sc-latest.json",
+      "fonte_oficial": "https://www.sie.sc.gov.br/",
+      "ativo": false,
+      "observacao": "Dados ainda não disponíveis neste repositório"
+    },
+    {
+      "codigo": "FDE",
+      "nome": "Tabela de Preços FDE",
+      "orgao": "FDE — Fundação para o Desenvolvimento da Educação / SP",
+      "tipo": "composicao_sintetica",
+      "ambito": "estadual",
+      "estados_disponiveis": ["sp"],
+      "arquivo_template": "dados/fde/sp/composicoes-fde-sp-latest.json",
+      "fonte_oficial": "https://www.fde.sp.gov.br/PagePublic/InternaNoticias.aspx?codigoMenu=114",
+      "ativo": false,
+      "observacao": "Dados ainda não disponíveis neste repositório"
+    }
+  ]
+}

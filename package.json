@@ -1,0 +1,22 @@
+{
+  "name": "precos-obras-br",
+  "version": "1.0.0",
+  "description": "Bases de preços para construção civil brasileira em formato JSON — SINAPI, SICRO3, ORSE, SEINFRA e outras",
+  "scripts": {
+    "sinapi:pe":  "node scripts/baixar-sinapi.cjs --uf pe",
+    "sinapi:sp":  "node scripts/baixar-sinapi.cjs --uf sp",
+    "sinapi:rj":  "node scripts/baixar-sinapi.cjs --uf rj",
+    "sinapi:mg":  "node scripts/baixar-sinapi.cjs --uf mg",
+    "sinapi:ba":  "node scripts/baixar-sinapi.cjs --uf ba",
+    "sinapi:rs":  "node scripts/baixar-sinapi.cjs --uf rs",
+    "sinapi:pr":  "node scripts/baixar-sinapi.cjs --uf pr",
+    "sinapi:sc":  "node scripts/baixar-sinapi.cjs --uf sc",
+    "sinapi:go":  "node scripts/baixar-sinapi.cjs --uf go",
+    "sinapi:df":  "node scripts/baixar-sinapi.cjs --uf df",
+    "sinapi:all": "node scripts/baixar-sinapi.cjs --uf all"
+  },
+  "dependencies": {
+    "dotenv": "^16.0.0",
+    "node-fetch": "^2.7.0"
+  }
+}
