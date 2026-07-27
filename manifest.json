@@ -43,11 +43,14 @@
       "orgao": "SEINFRA — Secretaria das Cidades e Infraestrutura / CE",
       "tipo": "composicao_sintetica",
       "ambito": "estadual",
-      "estados_disponiveis": [],
+      "estados_disponiveis": [
+        "ce"
+      ],
       "arquivo_template": "dados/seinfra/ce/composicoes-seinfra-ce-latest.json",
       "fonte_oficial": "https://seinfra.ce.gov.br/index.php/legislacao/tabela-de-precos",
-      "ativo": false,
-      "observacao": "Dados ainda não disponíveis neste repositório"
+      "ativo": true,
+      "observacao": "Dados ainda não disponíveis neste repositório",
+      "ultima_referencia": "2023-10"
     },
     {
       "codigo": "SUDECAP",
@@ -55,7 +58,9 @@
       "orgao": "SUDECAP — Superintendência de Desenvolvimento da Capital / BH",
       "tipo": "composicao_sintetica",
       "ambito": "municipal",
-      "estados_disponiveis": ["mg"],
+      "estados_disponiveis": [
+        "mg"
+      ],
       "arquivo_template": "dados/sudecap/mg/composicoes-sudecap-mg-latest.json",
       "fonte_oficial": "https://prefeitura.pbh.gov.br/sudecap/informacoes/sistemas-de-informacoes-e-custos-de-obras",
       "ativo": false,
@@ -67,7 +72,9 @@
       "orgao": "EMOP — Empresa de Obras Públicas do Estado do Rio de Janeiro",
       "tipo": "composicao_sintetica",
       "ambito": "estadual",
-      "estados_disponiveis": ["rj"],
+      "estados_disponiveis": [
+        "rj"
+      ],
       "arquivo_template": "dados/emop/rj/composicoes-emop-rj-latest.json",
       "fonte_oficial": "https://www.emop.rj.gov.br/",
       "ativo": false,
@@ -79,7 +86,9 @@
       "orgao": "Prefeitura de São Paulo / SMUL",
       "tipo": "composicao_sintetica",
       "ambito": "municipal",
-      "estados_disponiveis": ["sp"],
+      "estados_disponiveis": [
+        "sp"
+      ],
       "arquivo_template": "dados/cpos/sp/composicoes-cpos-sp-latest.json",
       "fonte_oficial": "https://www.prefeitura.sp.gov.br/cidade/secretarias/licenciamento/obras_particulares/",
       "ativo": false,
@@ -91,7 +100,9 @@
       "orgao": "SETOP — Secretaria de Estado de Transportes e Obras Públicas / MG",
       "tipo": "composicao_sintetica",
       "ambito": "estadual",
-      "estados_disponiveis": ["mg"],
+      "estados_disponiveis": [
+        "mg"
+      ],
       "arquivo_template": "dados/setop/mg/composicoes-setop-mg-latest.json",
       "fonte_oficial": "https://www.infraestrutura.mg.gov.br/component/gmg/story/621",
       "ativo": false,
@@ -103,7 +114,9 @@
       "orgao": "SIE — Secretaria de Infraestrutura e Mobilidade / SC",
       "tipo": "composicao_sintetica",
       "ambito": "estadual",
-      "estados_disponiveis": ["sc"],
+      "estados_disponiveis": [
+        "sc"
+      ],
       "arquivo_template": "dados/sco/sc/composicoes-sco-sc-latest.json",
       "fonte_oficial": "https://www.sie.sc.gov.br/",
       "ativo": false,
@@ -115,7 +128,9 @@
       "orgao": "FDE — Fundação para o Desenvolvimento da Educação / SP",
       "tipo": "composicao_sintetica",
       "ambito": "estadual",
-      "estados_disponiveis": ["sp"],
+      "estados_disponiveis": [
+        "sp"
+      ],
       "arquivo_template": "dados/fde/sp/composicoes-fde-sp-latest.json",
       "fonte_oficial": "https://www.fde.sp.gov.br/PagePublic/InternaNoticias.aspx?codigoMenu=114",
       "ativo": false,
